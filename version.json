@@ -1,13 +1,13 @@
 {
   "app": "MUSE_CINEMA_STUDIO",
-  "version": "3.0",
-  "title": "Bản cập nhật MUSE CINEMA STUDIO v3.0",
-  "changelog": "• Bản v3.0: Thêm thể loại Phim Drama chuyên biệt và tự động lưu khóa chuẩn ánh sáng cảm biến Sony Venice 2 / FX9 4K–8K (ống kính 50mm/85mm f/1.8 • cân bằng trắng 5600K sạch tinh • bù sáng mặt +0.4 EV • tôn da sáng hồng chi tiết thật và xóa phông kem mịn)",
+  "version": "3.1",
+  "title": "Bản cập nhật MUSE CINEMA STUDIO v3.1",
+  "changelog": "Nâng cấp v3.1: Ảnh tĩnh 1920x1280 cho Nhân vật (Bảng 5 khung hình: Chân dung, 3/4 Trái-Phải, 3/4 Phải-Trái, Toàn thân, Toàn thân 3/4) & Bối cảnh; nâng cấp mô tả nhân vật siêu chi tiết đầy đủ độ tuổi, vóc dáng, khuôn mặt, trang phục & thêm nút AI Viết Chi Tiết.",
   "mandatory": false,
-  "patchFile": "update_v3.0.zip",
-  "patchSize": 288628,
-  "patchUrl": "https://raw.githubusercontent.com/nguyenngoclinhvip-arch/muse-cinema-studio-updates/main/patches/update_v3.0.zip",
-  "sha256": "63f582f94dd2bf33fa8e1298864928cf35bcd4fdce5b6ec1b3cd44f6ffa9691c",
-  "publishedAt": "2026-11-24T11:13:49.796Z",
-  "signature": "kbomg0u9NXUNmhE3382s2e7GqG0U8q1HE4euFuJL-gjMLX45F64wMriwHTWKLBKQR29TJhs-Z0PGE8coKTMrZTD_df6j1H4oxD3fiOmtv2eUxeKtX7Nyj6oxgp3CmlGDc2sUGiceMFM_Cca2DTMaZKaNQH9QY2aIKdECqFuLnkDgtmW0VL1qHjt46W3SvdW6CptCvRd0ruWqcT7bANX5OldTw-TdpJrwqawe76ERc3DmLBE_NhdVO5rXFe_2x-pM0xkgszEOR8aDeM4MagAF8DaC9WNOem6zXNritxycLB4P3STQw8xYSuPp-QqPzRcU0rXeeEMTaIoxa8Cy5QVxJg"
+  "patchFile": "update_v3.1.zip",
+  "patchSize": 293476,
+  "patchUrl": "https://raw.githubusercontent.com/nguyenngoclinhvip-arch/muse-cinema-studio-updates/main/patches/update_v3.1.zip",
+  "sha256": "8d38043836401c177233b44d824fe4f8f41a46843da4a71705b5fe5802857c6d",
+  "publishedAt": "2026-11-30T19:14:37.502Z",
+  "signature": "XsVndtnSiTN5sQu29xFRcDhXF958TqtqJHAnYsSXEIV4JR6uGMvbbT26dvqgalxN-e4kqff_GOhwwzNfggl30IvAPl04rmWGyvAzdfqslPABEQtmdpAgEFADjQG_NqEAHjWyjwP2FSeM8g8Chqt2QH1HR2IQ_x_Zlc40dXFBPoDBSC5wy1qJsLFKyqxHcQbNOVgtanBv_LaqqgTlXPm_xOjpufE2uCOMHOP0TrtoPzxMD8XqunIok9pxlt_yWDWiZ1Zvi2ZJ0ns_Yn95PpxQ4LFxyj74V-dkcHwulLoYoptXZOw93MkOGu2EN6bEJkeAwJbClNUFsiMoxMSi8K8YEw"
 }
