@@ -1,13 +1,13 @@
 {
   "app": "MUSE_CINEMA_STUDIO",
-  "version": "3.1",
-  "title": "Bản cập nhật MUSE CINEMA STUDIO v3.1",
-  "changelog": "Nâng cấp v3.1: Ảnh tĩnh 1920x1280 cho Nhân vật (Bảng 5 khung hình: Chân dung, 3/4 Trái-Phải, 3/4 Phải-Trái, Toàn thân, Toàn thân 3/4) & Bối cảnh; nâng cấp mô tả nhân vật siêu chi tiết đầy đủ độ tuổi, vóc dáng, khuôn mặt, trang phục & thêm nút AI Viết Chi Tiết.",
+  "version": "3.2",
+  "title": "Bản cập nhật MUSE CINEMA STUDIO v3.2",
+  "changelog": "Nâng cấp v3.2: (1) Thêm quy trình Bước 3A Tạo Ảnh Tham Chiếu Phân Cảnh (Keyframe) trước rồi mới Quay Video từ ảnh khóa #1 để đồng nhất khuôn mặt & trang phục tuyệt đối; (2) Thêm chế độ Camera khóa thẳng nhân vật đang nói & tự động cắt góc Shot/Reverse-Shot chống nhảy thoại; (3) Sửa triệt để lỗi khớp nhầm tên vai diễn chuỗi con và ưu tiên thứ tự ảnh nhân vật đang nói.",
   "mandatory": false,
-  "patchFile": "update_v3.1.zip",
-  "patchSize": 293476,
-  "patchUrl": "https://raw.githubusercontent.com/nguyenngoclinhvip-arch/muse-cinema-studio-updates/main/patches/update_v3.1.zip",
-  "sha256": "8d38043836401c177233b44d824fe4f8f41a46843da4a71705b5fe5802857c6d",
-  "publishedAt": "2026-11-30T19:14:37.502Z",
-  "signature": "XsVndtnSiTN5sQu29xFRcDhXF958TqtqJHAnYsSXEIV4JR6uGMvbbT26dvqgalxN-e4kqff_GOhwwzNfggl30IvAPl04rmWGyvAzdfqslPABEQtmdpAgEFADjQG_NqEAHjWyjwP2FSeM8g8Chqt2QH1HR2IQ_x_Zlc40dXFBPoDBSC5wy1qJsLFKyqxHcQbNOVgtanBv_LaqqgTlXPm_xOjpufE2uCOMHOP0TrtoPzxMD8XqunIok9pxlt_yWDWiZ1Zvi2ZJ0ns_Yn95PpxQ4LFxyj74V-dkcHwulLoYoptXZOw93MkOGu2EN6bEJkeAwJbClNUFsiMoxMSi8K8YEw"
+  "patchFile": "update_v3.2.zip",
+  "patchSize": 303960,
+  "patchUrl": "https://raw.githubusercontent.com/nguyenngoclinhvip-arch/muse-cinema-studio-updates/main/patches/update_v3.2.zip",
+  "sha256": "33412d71118213337463eebbdff4206c63732c7534cac49027220a58828def4e",
+  "publishedAt": "2026-12-01T07:49:07.671Z",
+  "signature": "BcTbuyoE1ua4YgDcKzAOf_CbEhQuzIJVqKdxdwITIUhmbNoHJlkMM_tYHI7r-RH_1kZZGxl7M6wdsnUYkdlFk90bjup3ZqkAB4iMJ-vBKj8afrohY4SHuwldd5uW-zsR-bKuDtc_ju0-vsjAk6hp7J60FYU4JlfcfaQO1wYLyT03Z8Hum_hazPYUhS6bALFKJl3owzrZEpy9FT00GOwSEcOlzraPxuzZ9WyuF4gqnEhhy6GI3ih0gA1JDdEUd6X1fVZ2MDfLB9k1xqmvZwUJKfF93Qw76hVkk1WOOn3JjzXxlKJ-c8jQ_BRhgIpoan0-GVvWRiuh6Mmjk2eh8GMmfQ"
 }
