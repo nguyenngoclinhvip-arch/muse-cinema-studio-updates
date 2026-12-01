@@ -1,13 +1,13 @@
 {
   "app": "MUSE_CINEMA_STUDIO",
-  "version": "3.2",
-  "title": "Bản cập nhật MUSE CINEMA STUDIO v3.2",
-  "changelog": "Nâng cấp v3.2: (1) Thêm quy trình Bước 3A Tạo Ảnh Tham Chiếu Phân Cảnh (Keyframe) trước rồi mới Quay Video từ ảnh khóa #1 để đồng nhất khuôn mặt & trang phục tuyệt đối; (2) Thêm chế độ Camera khóa thẳng nhân vật đang nói & tự động cắt góc Shot/Reverse-Shot chống nhảy thoại; (3) Sửa triệt để lỗi khớp nhầm tên vai diễn chuỗi con và ưu tiên thứ tự ảnh nhân vật đang nói.",
+  "version": "3.3",
+  "title": "Bản cập nhật MUSE CINEMA STUDIO v3.3",
+  "changelog": "v3.3: Sua triet de loi web Muse.ai da tao anh/video nhung khong hien tren tool — tu dong cuon danh thuc anh/video bi ao hoa & Loading, tai anh 3 tang vuot CORS, sua loi ket vong xoay sau khi tao anh phan canh, chong nhay/tai lai anh 4MB moi 2 giay khi quay, them thanh tien do noi & tu dong bo WebSocket khi ket noi lai.",
   "mandatory": false,
-  "patchFile": "update_v3.2.zip",
-  "patchSize": 303960,
-  "patchUrl": "https://raw.githubusercontent.com/nguyenngoclinhvip-arch/muse-cinema-studio-updates/main/patches/update_v3.2.zip",
-  "sha256": "33412d71118213337463eebbdff4206c63732c7534cac49027220a58828def4e",
-  "publishedAt": "2026-12-01T07:49:07.671Z",
-  "signature": "BcTbuyoE1ua4YgDcKzAOf_CbEhQuzIJVqKdxdwITIUhmbNoHJlkMM_tYHI7r-RH_1kZZGxl7M6wdsnUYkdlFk90bjup3ZqkAB4iMJ-vBKj8afrohY4SHuwldd5uW-zsR-bKuDtc_ju0-vsjAk6hp7J60FYU4JlfcfaQO1wYLyT03Z8Hum_hazPYUhS6bALFKJl3owzrZEpy9FT00GOwSEcOlzraPxuzZ9WyuF4gqnEhhy6GI3ih0gA1JDdEUd6X1fVZ2MDfLB9k1xqmvZwUJKfF93Qw76hVkk1WOOn3JjzXxlKJ-c8jQ_BRhgIpoan0-GVvWRiuh6Mmjk2eh8GMmfQ"
+  "patchFile": "update_v3.3.zip",
+  "patchSize": 308027,
+  "patchUrl": "https://raw.githubusercontent.com/nguyenngoclinhvip-arch/muse-cinema-studio-updates/main/patches/update_v3.3.zip",
+  "sha256": "e19e497b2002167cb299c1ef6e87c60688701f434b3ef58b4a15dc5b21c1362d",
+  "publishedAt": "2026-12-01T08:47:01.877Z",
+  "signature": "v_95RZJesBVLccssIN-rezt3b5iveJ1Ao9k2_AsMKFoteyvUsSsShyCjPJfvx-yQNU-UFp9F5SyZcJZMzS5SOphuaUuGaUAB3IGKA4XxnOQ02b5iUU3s6n-XN-9Bn-MOakOaDc18Jc5fGfo4Xoer_JQI0qeiWtBJnxp1X4FKAodRXp1_8vT-awcGs9HX6kvHzHG1qSiYX9MO7ikrQ2MESR4b6TKFPOG6HHq4aCsj4qCpU1ZCEpBMBfdtqxf3lqJQSB6hnzVEbM9T8fIcZ_9RffxuoMnndFIdIrXj9jUVA-a6cUB7ngiJCimdgmR4sCSA6DNgaPqJq1_MRtv26Bki6g"
 }
